@@ -1,0 +1,37 @@
+{
+  "program": {
+    "name": "Филология",
+    "description": "Программа готовит специалистов по литературоведению и лингвистике. Выпускники образовательной программы обладают необходимыми знаниями для развития собственной научной парадигмы, навыками, которые важны для проведения исследований.",
+    "url": "https://spb.hse.ru/ba/philology/"
+  },
+  "people": [
+    {
+      "role": "Студентка",
+      "name": "Геркова Виктория Алексеевна",
+      "email": "vialgerkova@edu.hse.ru",
+      "photo": "img/about/student.jpg",
+      "links": [
+        { "text": "Контрольная 1", "url": "https://vialgerkova.github.io/nautilus_website/" },
+        { "text": "Контрольная 2", "url": "https://vialgerkova.github.io/nautilus-css/" }
+      ]
+    },
+    {
+      "role": "Академический руководитель образовательной программы",
+      "name": "Шерстинова Татьяна Юрьевна",
+      "email": "tsherstinova@hse.ru",
+      "photo": "img/about/head.jpg",
+      "links": [
+        { "text": "Страница руководителя", "url": "https://www.hse.ru/org/persons/209332050/" }
+      ]
+    },
+    {
+      "role": "Менеджер образовательной программы",
+      "name": "Тайванен Вероника Вадимовна",
+      "email": "vtaivanen@hse.ru",
+      "photo": "img/about/manager.jpg",
+      "links": [
+        { "text": "Страница менеджера", "url": "https://www.hse.ru/org/persons/203204" }
+      ]
+    }
+  ]
+}

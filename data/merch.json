@@ -1,0 +1,8 @@
+[
+  { "code": "vinyl",   "title": "Виниловая пластинка", "price": 2500, "image": "img/merch/vinyl.jpg" },
+  { "code": "tshirt",  "title": "Футболка",            "price": 1500, "image": "img/merch/tshirt.jpg" },
+  { "code": "poster",  "title": "Постер",              "price": 500,  "image": "img/merch/poster.jpg" },
+  { "code": "mug",     "title": "Кружка",              "price": 700,  "image": "img/merch/mug.jpg" },
+  { "code": "badge",   "title": "Значок",              "price": 150,  "image": "img/merch/badge.jpg" },
+  { "code": "notebook","title": "Блокнот",             "price": 400,  "image": "img/merch/notebook.jpg" }
+]
