@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1"> <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Главная — Наутилус Помпилиус</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+ 
+<nav> <button class="menu-toggle" onclick="document.querySelector('nav').classList.toggle('open')">☰ Меню</button>
+  <a href="index.html">
+    <img src="img/logo.png" alt="Логотип Наутилус Помпилиус">
+  <a href="index.html" >Главная</a>
+  <a href="history.html">История</a>
+  <a href="members.html">Состав</a>
+  <a href="discography.html">Дискография</a>
+  <a href="discography.html#albums">Альбомы</a>
+  <a href="gallery.html">Галерея</a>
+  <a href="contacts.html">Контакты</a> 
+  <a href="shop.html" class="active" >Магазин</a> 
+  <a href="about.html">О студенте</a>
+  <a href="dom_js.html">DOM</a>
+  <a href="task.html">Задача</a>
+
+  <a href="https://butusov.ru" target="_blank" rel="noopener">
+    Сайт
+  </a>
+
+  <a href="https://butusov.ru" target="_blank" rel="noopener">
+  <img src="img/butusov.png" alt="Сайт Вячеслава Бутусова">
+</a>
+</nav>
+<a id="top"></a>
+
+<h1>Магазин</h1>
+
+<div class="page-nav">
+  <a href="#goods">Раздел 1. Товары</a> |
+  <a href="#info">Раздел 2. Как заказать</a> |
+  <a href="#top">К началу</a>
+</div>
+
+<h2 id="goods">Заказ мерча</h2>
+
+<form class="order-form" action="https://www.bing.com/search" method="get" target="_blank">
+  <input type="hidden" name="q" value="Наутилус Помпилиус мерч">
+
+  <label for="customer_name">Ваше имя</label>
+  <input type="text" id="customer_name" name="customer_name" value="Иван">
+
+  <fieldset>
+    <legend>Выберите товар</legend>
+    <ul id="node_for_insert" class="cards"></ul>
+  </fieldset>
+
+  <label for="amount">Количество</label>
+  <input type="number" id="amount" name="amount" value="1" min="1" max="10">
+
+  <input type="submit" value="В корзину">
+</form>
+
+<h2 id="info">Как заказать</h2>
+<p>Выберите товар, укажите имя и количество и нажмите «В корзину».</p>
+<p><a href="#top">К началу</a></p>
+
+<script src="js/shop.js" defer></script>
